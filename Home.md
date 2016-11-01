@@ -5,7 +5,8 @@ MVPA tutorial - Rogers lab brain imaging unit
 Pattern classification in the context of neuroimaging data is often highly <a href = "https://en.wikipedia.org/wiki/Underdetermined_system">underdetermined</a>. For example, a typical fMRI data might have 100,000 features (voxels) with only a few hunderds of training examples (stimuli presented). To tackle this issue of underdeterminacy while fitting whole brain models (i.e. without pre-defining ROIs), we tend to use sparse methods, such as the Logistic LASSO, which will be the main focus of this tutorial.  
 
 The content is listed on the **right hand side** -> 
-
+<br>
+<br>
 <p align="center">
 </p>
 <img src = "https://github.com/QihongL/MVPA_tutorial/blob/master/pics/normball_l1l2.png" width = 500>
